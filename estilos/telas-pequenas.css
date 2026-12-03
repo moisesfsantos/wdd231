@@ -165,3 +165,27 @@ footer {
 .redes-sociais a:hover {
     color: var(--secondary-color);
 }
+
+.grupo-nivel {
+    border: 1px solid var(--cor-borda);
+    border-radius: 6px;
+    padding: 0.9rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+}
+
+.grupo-nivel legend {
+    font-weight: 700;
+    color: var(--cor-primaria);
+    padding: 0 0.4rem;
+}
+
+.form-associacao label.opcao-radio {
+    flex-direction: row;
+    align-items: center;
+    font-weight: 400;
+    color: var(--cor-texto);
+    gap: 0.6rem;
+    cursor: pointer;
+}
