@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Planejamento do Site | Dica Pro Enem</title>
+    <meta name="description" content="Documento de planejamento do site Dica Pro Enem: finalidade, cenários, paleta de cores, tipografia e wireframes.">
+    <meta name="author" content="Moisés Ferreira dos Santos">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Plus+Jakarta+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos/planejamento.css">
+</head>
+<body>
+    <header class="topo-planejamento">
+        <div class="container">
+            <p class="etiqueta">WDD 231 • Semana 05 • Planejamento do Projeto</p>
+            <h1>Dica Pro Enem</h1>
+            <p class="subtitulo">Documento de planeamento estrutural, visual e funcional do portal educacional.</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section aria-labelledby="sec-nome">
+            <h2 id="sec-nome">1. Nome do Site</h2>
+            <p><strong>Dica Pro Enem</strong></p>
+            <p>O nome foi escolhido por ser direto, memorável e alinhado ao objetivo central do portal: oferecer orientações objetivas, estratégias de prova e recursos práticos para estudantes focados no ENEM.</p>
+        </section>
+
+        <section aria-labelledby="sec-finalidade">
+            <h2 id="sec-finalidade">2. Finalidade do Site</h2>
+            <p>O portal será estruturado em três páginas para apoiar estudantes na preparação para o ENEM, reunindo:</p>
+            <ul>
+                <li>Orientações estratégicas de estudo e organização de cronogramas.</li>
+                <li>Dicas práticas para a estrutura e argumentação da redação.</li>
+                <li>Catálogo dinâmico de temas, simulados e conteúdos por área do conhecimento alimentado por ficheiro JSON.</li>
+                <li>Recursos interativos com <code>localStorage</code> para marcar temas concluídos, favoritos e acompanhar o progresso.</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="sec-cenarios">
+            <h2 id="sec-cenarios">3. Cenários do Público-Alvo</h2>
+            <ul>
+                <li><strong>Cenário 1:</strong> Um estudante em fase de revisão quer saber como distribuir o tempo semanal entre Matemática, Ciências da Natureza, Linguagens, Ciências Humanas e Redação — onde encontra orientações e sugestões de cronograma?</li>
+                <li><strong>Cenário 2:</strong> Um estudante deseja filtrar conteúdos por área de conhecimento e guardar os tópicos que ainda precisa de praticar para consultar noutra sessão — como o site oferece esse acompanhamento?</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="sec-cores">
+            <h2 id="sec-cores">4. Esquema de Cores</h2>
+            <p>O esquema abaixo é utilizado diretamente neste documento e servirá de base visual para o projeto:</p>
+            <div class="grade-cores">
+                <article class="cartao-cor">
+                    <span class="amostra cor-primaria" aria-hidden="true"></span>
+                    <h3>Azul Marinho Profundo (#102A43)</h3>
+                    <p><strong>Uso:</strong> Cabeçalho, títulos principais, barras de destaque e textos de alta leitura sobre fundos claros.</p>
+                </article>
+                <article class="cartao-cor">
+                    <span class="amostra cor-secundaria" aria-hidden="true"></span>
+                    <h3>Âmbar / Ouro Educativo (#B45309)</h3>
+                    <p><strong>Uso:</strong> Bordas de destaque, etiquetas de seção, indicadores de progresso e elementos de chamada visual.</p>
+                </article>
+                <article class="cartao-cor">
+                    <span class="amostra cor-fundo" aria-hidden="true"></span>
+                    <h3>Cinza Claro Neutro (#F8FAFC) e Branco (#FFFFFF)</h3>
+                    <p><strong>Uso:</strong> Fundo geral da página (#F8FAFC) e superfície dos cartões de conteúdo (#FFFFFF) para garantir conforto visual e contraste elevado.</p>
+                </article>
+            </div>
+        </section>
+
+        <section aria-labelledby="sec-tipografia">
+            <h2 id="sec-tipografia">5. Tipografia</h2>
+            <ul>
+                <li><strong>Títulos (<code>Merriweather</code>, serifada):</strong> transmite autoridade académica e clareza editorial nos cabeçalhos e títulos de seção.</li>
+                <li><strong>Corpo e interface (<code>Plus Jakarta Sans</code>, sans-serif):</strong> oferece excelente legibilidade em ecrãs pequenos e grandes, ideal para listas, textos explicativos e tabelas/cartões de estudo.</li>
+            </ul>
+        </section>
+
+        <section aria-labelledby="sec-wireframe">
+            <h2 id="sec-wireframe">6. Wireframes da Página Inicial</h2>
+            <p>Esboços em preto e branco representando a estrutura da página inicial em ecrã pequeno (mobile) e ecrã grande (desktop/tablet):</p>
+            <div class="grade-wireframes">
+                <figure>
+                    <img src="imagens/wireframe-mobile.png" alt="Esboço em preto e branco do wireframe da página inicial em tela pequena">
+                    <figcaption>Ecrã pequeno (Mobile): cabeçalho compacto, bloco de boas-vindas, resumo de áreas/dicas em coluna única e rodapé.</figcaption>
+                </figure>
+                <figure>
+                    <img src="imagens/wireframe-desktop.png" alt="Esboço em preto e branco do wireframe da página inicial em tela grande">
+                    <figcaption>Ecrã grande (Desktop): navegação horizontal, destaque inicial, grade multi-coluna de recursos e rodapé.</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+
+    <footer class="rodape-planejamento">
+        <div class="container">
+            <p><strong>Dica Pro Enem</strong> • Planeamento de Projeto • Moisés Ferreira dos Santos</p>
+        </div>
+    </footer>
+</body>
+</html>
