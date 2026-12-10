@@ -1,0 +1,133 @@
+.sobre-main {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 1rem;
+  overflow-x: hidden;
+}
+
+.aviso-visita {
+  margin-bottom: 1.25rem;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid #102a43;
+  background-color: #f4f6f8;
+}
+
+/* Telas pequenas: 320px a 640px */
+.grade-itens {
+  display: grid;
+  gap: 1rem;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "cartao"
+    "cartao"
+    "cartao"
+    "cartao"
+    "cartao"
+    "cartao"
+    "cartao"
+    "cartao";
+}
+
+.cartao-sobre {
+  display: grid;
+  gap: 0.6rem;
+  padding: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #ffffff;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "titulo"
+    "foto"
+    "endereco"
+    "descricao"
+    "botao";
+}
+
+.cartao-sobre h2 {
+  grid-area: titulo;
+  margin: 0;
+  font-size: 1.15rem;
+}
+
+.cartao-sobre figure {
+  grid-area: foto;
+  margin: 0;
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+.cartao-sobre figure img {
+  display: block;
+  width: 100%;
+  height: auto;
+  max-width: 300px;
+}
+
+.cartao-sobre address {
+  grid-area: endereco;
+  font-style: normal;
+  font-weight: 600;
+}
+
+.cartao-sobre p {
+  grid-area: descricao;
+  margin: 0;
+}
+
+.cartao-sobre button {
+  grid-area: botao;
+  justify-self: start;
+  padding: 0.5rem 0.9rem;
+  cursor: pointer;
+}
+
+/* Telas médias: 641px a 1024px */
+@media (min-width: 641px) {
+  .grade-itens {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-areas:
+      "cartao cartao"
+      "cartao cartao"
+      "cartao cartao"
+      "cartao cartao";
+  }
+
+  .cartao-sobre {
+    grid-template-columns: 160px 1fr;
+    grid-template-areas:
+      "foto titulo"
+      "foto endereco"
+      "foto descricao"
+      "foto botao";
+  }
+
+  .cartao-sobre figure img {
+    transition: transform 0.3s ease, filter 0.3s ease;
+  }
+
+  .cartao-sobre:hover figure img {
+    transform: scale(1.04);
+    filter: brightness(1.05);
+  }
+}
+
+/* Telas grandes: 1025px e acima */
+@media (min-width: 1025px) {
+  .grade-itens {
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-areas:
+      "cartao cartao cartao cartao"
+      "cartao cartao cartao cartao";
+  }
+
+  .cartao-sobre {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "titulo"
+      "foto"
+      "endereco"
+      "descricao"
+      "botao";
+  }
+}
