@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portal de Recursos Organizados | Início</title>
+  <meta name="description" content="Site dinâmico e responsivo com catálogo consultável, modal de detalhes, armazenamento local e formulário integrado.">
+  <meta name="author" content="Moisés Ferreira dos Santos">
+  <meta property="og:title" content="Portal de Recursos Organizados | Início">
+  <meta property="og:description" content="Explore recursos organizados dinamicamente com acesso rápido, filtragem e detalhes em janela modal.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles/normalize.css">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/large.css">
+  <script type="module" src="scripts/main.js"></script>
+</head>
+<body>
+  <header class="topo">
+    <div class="topo-barra">
+      <a class="marca" href="index.html">Portal Organizado</a>
+      <button id="menu-btn" class="menu-btn" type="button" aria-expanded="false" aria-controls="menu-nav" aria-label="Abrir menu de navegação">☰</button>
+    </div>
+    <nav id="menu-nav" class="menu-nav" aria-label="Navegação principal">
+      <a href="index.html" aria-current="page" class="ativo">Início</a>
+      <a href="catalogo.html">Catálogo</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Organização Prática de Recursos e Guias</h1>
+      <p>Conteúdo carregado dinamicamente via JSON, com filtragem instantânea, armazenamento local e janela de detalhes acessível.</p>
+      <p id="aviso-visita" class="aviso-visita" aria-live="polite"></p>
+    </section>
+
+    <section aria-labelledby="titulo-destaques">
+      <div class="cabecalho-secao">
+        <h2 id="titulo-destaques">Itens em Destaque e Consulta</h2>
+        <label for="filtro-categoria">Filtrar por categoria:</label>
+        <select id="filtro-categoria">
+          <option value="todas">Todas as categorias</option>
+          <option value="Principal">Principal</option>
+          <option value="Essencial">Essencial</option>
+          <option value="Complementar">Complementar</option>
+        </select>
+      </div>
+      <div id="grade-itens" class="grade-itens" aria-live="polite"></div>
+    </section>
+
+    <dialog id="modal-detalhes" class="modal" aria-labelledby="modal-titulo">
+      <div class="modal-conteudo">
+        <h2 id="modal-titulo"></h2>
+        <p><strong>Categoria:</strong> <span id="modal-categoria"></span></p>
+        <p><strong>Prioridade:</strong> <span id="modal-destaque"></span></p>
+        <p id="modal-descricao"></p>
+        <button id="fechar-modal" class="botao" type="button">Fechar</button>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="rodape">
+    <p>&copy; <span id="ano-atual"></span> Moisés Ferreira dos Santos — WDD 231</p>
+    <p>
+      <a href="atribuicoes.html">Atribuições</a> |
+      <a id="link-video" href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer">Demonstração em Vídeo</a>
+    </p>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,146 @@
+[
+  {
+    "id": "item-01",
+    "nome": "Estação de Trabalho Modular",
+    "categoria": "Equipamento",
+    "resumo": "Bancada compacta com organização de cabos e suporte ergonômico.",
+    "detalhes": "Projeto voltado a espaços reduzidos mantendo superfície útil ampla, iluminação direcionada e acesso rápido a ferramentas.",
+    "destaque": "Principal"
+  },
+  {
+    "id": "item-02",
+    "nome": "Guia de Rotina Noturna",
+    "categoria": "Planejamento",
+    "resumo": "Cronograma estruturado para turnos alternados e descanso.",
+    "detalhes": "Organiza blocos de estudo, pausas e recuperação para quem trabalha em horários extensos sem perder consistência.",
+    "destaque": "Principal"
+  },
+  {
+    "id": "item-03",
+    "nome": "Checklist de Revisão Técnica",
+    "categoria": "Qualidade",
+    "resumo": "Roteiro de inspeção visual, elétrica e funcional antes da entrega.",
+    "detalhes": "Verifica conexões, continuidade, segurança operacional e conformidade com os requisitos do projeto.",
+    "destaque": "Essencial"
+  },
+  {
+    "id": "item-04",
+    "nome": "Painel de Indicadores Locais",
+    "categoria": "Monitoramento",
+    "resumo": "Acompanhamento de metas diárias e progresso por etapa.",
+    "detalhes": "Centraliza o status das tarefas concluídas, pendências críticas e próximos marcos semanais.",
+    "destaque": "Essencial"
+  },
+  {
+    "id": "item-05",
+    "nome": "Arquivo de Referências Rápidas",
+    "categoria": "Documentação",
+    "resumo": "Consulta organizada de normas, atalhos e padrões de código.",
+    "detalhes": "Reúne exemplos práticos, convenções de nomenclatura e listas de conferência para consulta imediata.",
+    "destaque": "Complementar"
+  },
+  {
+    "id": "item-06",
+    "nome": "Kit de Testes de Interface",
+    "categoria": "Acessibilidade",
+    "resumo": "Verificação de contraste, foco por teclado e leitura semântica.",
+    "detalhes": "Garante navegação clara em telas de 320px até monitores largos, sem rolagem horizontal indesejada.",
+    "destaque": "Essencial"
+  },
+  {
+    "id": "item-07",
+    "nome": "Plano de Backup e Versão",
+    "categoria": "Segurança",
+    "resumo": "Rotina de salvamento incremental e histórico de alterações.",
+    "detalhes": "Evita perda de trabalho com commits descritivos, cópias organizadas e validação antes da publicação.",
+    "destaque": "Principal"
+  },
+  {
+    "id": "item-08",
+    "nome": "Mapa de Fluxo do Usuário",
+    "categoria": "Usabilidade",
+    "resumo": "Caminho direto entre entrada, exploração e envio de dados.",
+    "detalhes": "Reduz cliques desnecessários e deixa claro onde o usuário está em cada página do site.",
+    "destaque": "Complementar"
+  },
+  {
+    "id": "item-09",
+    "nome": "Tabela de Especificações",
+    "categoria": "Dados",
+    "resumo": "Estrutura padronizada de atributos para leitura dinâmica.",
+    "detalhes": "Mantém chaves consistentes no JSON para facilitar filtragem, ordenação e exibição em cartões.",
+    "destaque": "Essencial"
+  },
+  {
+    "id": "item-10",
+    "nome": "Módulo de Preferências",
+    "categoria": "Estado",
+    "resumo": "Persistência local de filtros e avisos de retorno do visitante.",
+    "detalhes": "Utiliza localStorage para lembrar escolhas recentes entre recarregamentos da página.",
+    "destaque": "Principal"
+  },
+  {
+    "id": "item-11",
+    "nome": "Janela de Detalhes (Modal)",
+    "categoria": "Interação",
+    "resumo": "Diálogo nativo para aprofundar informações sem sair da página.",
+    "detalhes": "Abre com foco claro, fecha por botão ou tecla Esc e mantém o contexto da grade principal.",
+    "destaque": "Essencial"
+  },
+  {
+    "id": "item-12",
+    "nome": "Formulário de Solicitação",
+    "categoria": "Entrada",
+    "resumo": "Coleta estruturada de nome, e-mail, assunto e mensagem.",
+    "detalhes": "Valida campos obrigatórios no navegador e encaminha os valores para a página de confirmação.",
+    "destaque": "Principal"
+  },
+  {
+    "id": "item-13",
+    "nome": "Página de Resumo de Envio",
+    "categoria": "Retorno",
+    "resumo": "Exibe os dados submetidos de forma legível após o envio.",
+    "detalhes": "Lê os parâmetros da URL e apresenta o comprovante visual do que foi preenchido no formulário.",
+    "destaque": "Complementar"
+  },
+  {
+    "id": "item-14",
+    "nome": "Registro de Créditos e Fontes",
+    "categoria": "Conformidade",
+    "resumo": "Lista transparente das origens de textos, ícones e referências.",
+    "detalhes": "Acessível diretamente pelo rodapé para cumprir os requisitos de atribuição do curso.",
+    "destaque": "Essencial"
+  },
+  {
+    "id": "item-15",
+    "nome": "Otimização de Desempenho",
+    "categoria": "Eficiência",
+    "resumo": "Controle de peso de ativos e carregamento progressivo.",
+    "detalhes": "Mantém cada página leve abaixo de 500 KB em cache vazio com imagens ajustadas ao contêiner.",
+    "destaque": "Essencial"
+  },
+  {
+    "id": "item-16",
+    "nome": "Grade Responsiva Fluida",
+    "categoria": "Layout",
+    "resumo": "Adaptação automática entre coluna única no celular e múltiplas colunas.",
+    "detalhes": "Evita estouro horizontal e mantém espaçamento equilibrado em todas as larguras.",
+    "destaque": "Principal"
+  },
+  {
+    "id": "item-17",
+    "nome": "Indicador de Página Ativa",
+    "categoria": "Navegação",
+    "resumo": "Destaque visual e semântico do link correspondente à página atual.",
+    "detalhes": "Aplica classe e atributo aria-current para orientar visitantes e leitores de tela.",
+    "destaque": "Complementar"
+  },
+  {
+    "id": "item-18",
+    "nome": "Roteiro de Demonstração",
+    "categoria": "Entrega",
+    "resumo": "Passo a passo objetivo para gravar o vídeo de 3 a 5 minutos.",
+    "detalhes": "Foca na busca assíncrona com try...catch, renderização dinâmica, modal, armazenamento e testes.",
+    "destaque": "Principal"
+  }
+]

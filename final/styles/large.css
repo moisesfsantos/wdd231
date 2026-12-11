@@ -1,0 +1,32 @@
+/* styles/large.css */
+@media (min-width: 768px) {
+  .menu-btn {
+    display: none;
+  }
+
+  .topo {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 0 1.5rem;
+  }
+
+  .topo-barra {
+    padding: 1rem 0;
+  }
+
+  .menu-nav {
+    display: flex;
+    flex-direction: row;
+    background: transparent;
+  }
+
+  .menu-nav a {
+    border-top: none;
+    padding: 1rem 1.1rem;
+  }
+
+  .grade-itens {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
