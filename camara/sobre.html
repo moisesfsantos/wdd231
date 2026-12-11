@@ -5,12 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Sobre a Câmara | Câmara de Comércio</title>
   <meta name="description" content="Conheça a região da Câmara de Comércio e oito pontos de interesse local.">
+  <meta name="author" content="Moisés Ferreira dos Santos">
+  <link rel="icon" href="imagens/favicon.png" type="image/png">
+
+  <meta property="og:title" content="Sobre a Nossa Região | Câmara de Comércio">
+  <meta property="og:description" content="Conheça polos comerciais, industriais, culturais, de saúde e lazer da nossa região com informações locais e mapa de interesse.">
+  <meta property="og:image" content="https://moisesfsantos.github.io/wdd231/camara/imagens/og-camara.png">
+  <meta property="og:url" content="https://moisesfsantos.github.io/wdd231/camara/sobre.html">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="estilos/normalize.css">
   <link rel="stylesheet" href="estilos/sobre.css">
   <script type="module" src="scripts/sobre.js"></script>
 </head>
 <body>
   <header>
-    <!-- Copie aqui o cabeçalho e a navegação do seu camara/index.html -->
+    <nav aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="diretorio.html">Diretório</a>
+      <a href="associacao.html">Associação</a>
+      <a href="sobre.html">Sobre</a>
+    </nav>
   </header>
 
   <main class="sobre-main">
@@ -18,7 +36,7 @@
 
     <aside id="aviso-visita" class="aviso-visita" aria-live="polite"></aside>
 
-    <section id="grade-itens" class="grade-itens" aria-label="Oito itens de interesse da região"></section>
+    <section id="grade-items" class="grade-items" aria-label="Oito itens de interesse da região"></section>
 
     <dialog id="modal-sobre" class="modal-sobre">
       <h2 id="modal-sobre-titulo"></h2>
@@ -33,3 +51,12 @@
   </footer>
 </body>
 </html>
+```[cite: 15, 16, 18]
+
+### Próximos passos após colar e guardar
+
+* Guarde o `sobre.html` (`Ctrl + S`), faça **Commit** e **Push** na aba **Source Control**, aguarde 1 a 2 minutos para o GitHub Pages atualizar e recarregue a página com `Ctrl + Shift + R`[cite: 18].
+* Rode novamente a **Auditoria da Página: S05** para confirmar que os pontos do `<head>`, do `<nav>` e dos 2 ficheiros CSS passaram[cite: 15, 16].
+* Aproveite e copie o cabeçalho e o rodapé do seu `camara/index.html` para o `<header>` e `<footer>` se quiser manter a identidade completa do site[cite: 18].
+
+Quer ajuda a conferir o resultado da auditoria S05 depois de fazer o *push*?
