@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0f4c81" />
+  <rect x="60" y="60" width="1080" height="510" rx="24" fill="#ffffff" fill-opacity="0.08" />
+  <text x="600" y="295" font-family="sans-serif" font-size="56" font-weight="700" text-anchor="middle" fill="#ffffff">Portal de Recursos Organizados</text>
+  <text x="600" y="365" font-family="sans-serif" font-size="30" text-anchor="middle" fill="#dbeafe">Catálogo Dinâmico, Guias Práticos e Ferramentas</text>
+</svg>
